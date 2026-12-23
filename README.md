@@ -32,4 +32,4 @@ SDG 12 - Responsible Consumption and Production.
 
 2. Run the application:
 
-   `streamlit run app.py`
+   `python -m streamlit run app.py`
